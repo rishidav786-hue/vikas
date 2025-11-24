@@ -1,0 +1,24 @@
+
+*- Guidelines for CA3:*
+* Student need to register for "Technical MOOC course"  that must be of 20-45hrs minimum. ( Note : Remember we only evaluating for registration for 5 marks. The course completion will be checked as a part of CA-1 in their next semester for this orientation to computing -2 course)
+* Students need to prepare their Resume of 1 page only. ( Note: There no specific format by us but should follow the standard).
+* Student must register and active on the platform given in the unit 6 in syllabus (include LinkedIn also if you can).
+* Student is going to design a logo on Figma platform on any scenario or on any startup idea of their own.
+* Students are going to prepare a word file or pdf and going to upload it on the ums only.   According to that they will be evaluated.
+* This file must have: 
+* All the links of the platform on which students have registered.
+* Link of the Technical MOOC course in which student has been registered.
+* And need to paste screenshots of these including the logo designed on Figma as proof.
+
+A sample file format is shared 👇 kindly refer.
+
+Evaluation Criteria Can be:
+Max. Marks: 30 
+5  Marks for Tech Mooc course Registration
+5  Marks for Resume
+10 Marks for their profile and activity including github repository
+5  Marks for Logo designing on Figma 
+5  Marks for File/ Report 
+
+
+dckhyiljghku
